@@ -1,8 +1,8 @@
-# AudioBook-Python
+# PDF to Audiobook
 
 A command-line tool that extracts text from a PDF and converts it to an MP3 audiobook using Google Text-to-Speech (gTTS).
 
-## Install
+## Install from PyPI
 
 ```bash
 pip install audiobook-python
@@ -30,6 +30,11 @@ Page numbers are 1-based and the end page is inclusive. gTTS requires an interne
 ```bash
 docker run --rm -v "$PWD:/data" ghcr.io/harshit2k9/audiobook-python:latest /data/book.pdf -o /data/audiobook.mp3
 ```
+
+
+## Source repository
+
+[GitHub repository](https://github.com/harshit2k9/PDF-to-Audiobook)
 
 ## Development
 
